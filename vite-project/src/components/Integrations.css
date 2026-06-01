@@ -1,0 +1,129 @@
+.integration {
+  min-height: 100vh;
+  background: #16171d;
+  padding: 80px 20px;
+  color: white;
+  overflow: hidden;
+}
+
+/* Header */
+
+.integration-header {
+  text-align: center;
+  max-width: 900px;
+  margin: auto;
+}
+
+.integration-header h2 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.gradient-badge {
+  display: inline-block;
+  margin: 20px 0 30px;
+
+  padding: 10px 24px;
+
+  border-radius: 50px;
+  border: 1px solid rgba(139, 240, 222, 0.4);
+
+  background: linear-gradient(
+    90deg,
+    #9de3cb,
+    #f3cb2f,
+    #ff8a00,
+    #ff0f7b
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.integration-header p {
+  max-width: 700px;
+  margin: auto;
+
+  color: #9e9e9e;
+  line-height: 1.8;
+}
+
+.integration-btn {
+  margin-top: 35px;
+
+  padding: 14px 34px;
+
+  border-radius: 12px;
+  border: 1px solid transparent;
+
+  color: white;
+  cursor: pointer;
+
+  background:
+    linear-gradient(#05080f, #05080f) padding-box,
+    linear-gradient(
+      90deg,
+      #9de3cb,
+      #ff9800,
+      #ff0f7b
+    ) border-box;
+}
+
+/* Layout */
+
+.integration-wrapper {
+  position: relative;
+
+
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Left Side */
+
+
+
+/* Center */
+
+
+
+/* Left connector */
+
+
+/* Right image */
+
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .integration-wrapper {
+    min-height: auto;
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .side {
+    position: static;
+
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .right-bg {
+    display: none;
+  }
+
+  .integration-wrapper::before {
+    display: none;
+  }
+
+  .integration-header h2 {
+    font-size: 2rem;
+  }
+}

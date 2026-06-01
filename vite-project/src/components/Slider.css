@@ -1,0 +1,54 @@
+.logo-section {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding: 20px 20px;
+  background: transparent;
+}
+
+.logo-track {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  animation: scroll-marquee 16s linear infinite;
+}
+
+.logo-slide {
+  flex: 0 0 auto;
+  width: 180px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-slide img {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+  opacity: 0.85;
+  transition: opacity 0.3s ease;
+}
+
+.logo-slide img:hover {
+  opacity: 1;
+}
+
+@keyframes scroll-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 768px) {
+  .logo-track {
+    gap: 20px;
+    animation-duration: 20s;
+  }
+
+  .logo-slide {
+    width: 140px;
+  }
+}
